@@ -135,6 +135,7 @@ $code-block-border-color: $bsl-border;
   font-size: 0.82em;
   padding: 0.7em 1em;
   width: 100%;
+  box-sizing: border-box;          // senão o padding vaza a margem direita
 }
 
 .reveal blockquote p,
