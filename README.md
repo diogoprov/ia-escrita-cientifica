@@ -71,7 +71,7 @@ index.qmd                     # os slides
 custom.scss                   # tema reveal.js com a paleta do site (--bsl-*)
 _quarto.yml                   # projeto Quarto, output-dir: docs, site-url
 LICENSE                       # CC BY 4.0 + licenças das figuras de terceiros
-assets/qr-provetelab.png      # QR code do slide final (https://provetelab.org)
+assets/qr-slides.png          # QR code do slide final (https://provetelab.org/ia-escrita-cientifica/)
 assets/figs/                  # figuras reaproveitadas de artigos abertos
 .github/workflows/publish.yml # render + deploy no GitHub Pages
 ```
