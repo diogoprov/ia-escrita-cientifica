@@ -35,11 +35,10 @@ format:
 
 0. O cenário: mais submissões, menos tempo de revisão
 1. Ética: por que autoria e responsabilidade não se delegam
-2. As regras das cinco maiores editoras
+2. As regras das cinco maiores editoras — e o COPE, quando elas se calam
 3. A Portaria CNPq nº 2.664/2026
-4. A posição do COPE
-5. Limites dos LLMs e cuidados ao gerar texto científico
-6. Boas práticas de reporte: o framework AIdIT
+4. Limites dos LLMs e cuidados ao gerar texto científico
+5. Boas práticas de reporte: o framework AIdIT
 
 ::: {.fonte}
 Slides, código e referências: github.com/diogoprov · Os slides marcados com **✂ opcional** no canto superior direito saem na versão de 40 min.
@@ -551,6 +550,30 @@ E "ter política" não quer dizer cobertura: analisando **439 periódicos de alt
 Wang Z, Gong M (2025). *A Cross-Disciplinary Analysis of AI Policies in Academic Peer Review*. Learned Publishing 39(1). doi:10.1002/leap.2035
 :::
 
+## Quando o periódico não diz nada: o COPE {.smaller}
+
+É a instância a que os editores recorrem quando a política da editora é omissa — e, em ecologia e evolução, **45% dos periódicos não têm orientação nenhuma**.
+
+O que o COPE acrescenta ao que já vimos é o **onde** e o **quê**:
+
+> Autores devem "ser transparentes ao divulgar, nos **Materiais e Métodos** (ou seção equivalente) do artigo, **como** a ferramenta de IA foi usada e **qual** ferramenta foi usada".
+
+A exigência vale para redação, imagens/gráficos e coleta ou análise de dados.
+
+::: {.bsl-destaque}
+**Regra de bolso:** declare em Métodos, nomeie a ferramenta e a finalidade, e assuma a responsabilidade.
+:::
+
+**Uma oferta prática:** tenho acesso ao Fórum e ao arquivo de casos do COPE. Se vocês esbarrarem num caso concreto — autoria disputada, suspeita de texto gerado, dúvida sobre o que declarar — me procurem.
+
+::: {.credito}
+Original: "be transparent in disclosing in the Materials and Methods (or similar section) of the paper how the AI tool was used and which tool was used".
+:::
+
+::: {.fonte}
+COPE, *Authorship and AI tools*: <https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools> · 45%: Drobniak et al. (2026), doi:10.1186/s41073-026-00230-1
+:::
+
 # 3 · A Portaria CNPq nº 2.664/2026 {.bsl-secao background-color="#f3eee3"}
 
 ## Antes da portaria: o Brasil regula IA cedo {.smaller}
@@ -612,51 +635,7 @@ Três consequências que costumam passar batido:
 
 E a responsabilidade tem dente: referência fabricada por LLM que entra no texto final é, pela alínea (d), responsabilidade integral dos autores — com sanções que vão de advertência a **suspensão do Lattes** e devolução de recursos (Arts. 33 e 34).
 
-## E se descumprir? {.smaller .opcional}
-
-A portaria não cria uma infração específica de "uso indevido de IA". Ela funciona pelo resultado:
-
-- **Infrações gravíssimas** (Art. 33): fabricação, falsificação ou manipulação fraudulenta de dados; **plágio**; submissão ou publicação duplicada; burla de processos avaliativos.
-- **Sanções** (Art. 34), isoladas ou cumuladas: advertência formal; suspensão de bolsas e auxílios; impedimento de participar de ações de fomento; **suspensão do Currículo Lattes de 3 meses a 1 ano**; devolução de recursos; revogação da outorga.
-
-::: {.bsl-destaque}
-Referência fabricada por LLM que passa para o texto final não é "erro da ferramenta". Pela alínea (d), é responsabilidade integral dos autores.
-:::
-
-# 4 · A posição do COPE {.bsl-secao background-color="#f3eee3"}
-
-## COPE em quatro frases {.smaller}
-
-1. "Ferramentas de IA **não podem ser listadas como autoras** de um artigo."
-2. Não podem sê-lo porque **não respondem** pelo trabalho, **não declaram** conflitos de interesse e **não gerenciam** direitos autorais e licenças.
-3. Autores devem "ser transparentes ao divulgar, nos **Materiais e Métodos** (ou seção equivalente) do artigo, **como** a ferramenta de IA foi usada e **qual** ferramenta foi usada".
-4. "Os autores são **integralmente responsáveis** pelo conteúdo do manuscrito, inclusive pelas partes produzidas por uma ferramenta de IA, e respondem por qualquer violação da ética em publicação."
-
-::: {.bsl-destaque}
-Alcance: a exigência vale para **redação do manuscrito, produção de imagens/gráficos e coleta ou análise de dados**.
-:::
-
-**Uma oferta prática:** tenho acesso ao Fórum e ao arquivo de casos do COPE. Se vocês esbarrarem num caso concreto — autoria disputada, suspeita de texto gerado, dúvida sobre o que declarar — me procurem, que eu levo ao Fórum ou busco no arquivo. É para isso que serve esse acesso.
-
-::: {.credito}
-Originais: "AI tools cannot be listed as an author of a paper."; "be transparent in disclosing in the Materials and Methods (or similar section) of the paper how the AI tool was used and which tool was used"; "Authors are fully responsible for the content of their manuscript, even those parts produced by an AI tool, and are thus liable for any breach of publication ethics."
-:::
-
-::: {.fonte}
-COPE, *Authorship and AI tools*: <https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools>
-:::
-
-## Por que o COPE importa mais que parece {.smaller .opcional}
-
-- O COPE é a instância a que os editores recorrem quando a política da editora **é omissa** — e ela é omissa com frequência.
-- Em ecologia e evolução, **45% dos periódicos não têm política própria** (Drobniak et al. 2026). Nesses casos, o COPE é o piso de fato.
-- A posição do COPE é **mais específica quanto ao local** (Métodos) do que várias políticas de editora, que só dizem "declare".
-
-::: {.bsl-destaque}
-Regra de bolso quando o periódico não diz nada: **declare em Métodos, nomeie a ferramenta e a finalidade, e assuma a responsabilidade.**
-:::
-
-# 5 · Limites dos LLMs {.bsl-secao background-color="#f3eee3"}
+# 4 · Limites dos LLMs {.bsl-secao background-color="#f3eee3"}
 
 ## Antes de falar de limites: o mapa dos termos {.smaller}
 
@@ -715,7 +694,7 @@ Um LLM prediz o próximo token dada a sequência anterior. O texto é **plausív
 > "ChatGPT is merely an efficient language bot that generates text by linguistic connections. It is, at present, 'just a giant autocomplete machine'."
 
 ::: {.bsl-destaque}
-Fluência e correção são propriedades **independentes**. O modelo otimiza a primeira. Quem verifica a segunda é você.
+Fluência e correção são propriedades **independentes**. O modelo otimiza a primeira. Quem verifica a segunda é você. Três perguntas antes de aceitar qualquer trecho: *Eu entendi por quê? Eu conseguiria defender isso numa arguição? Eu assino embaixo?*
 :::
 
 Séamus Martin, editor-chefe do *FEBS Journal*, formula o mesmo ponto de forma mais afiada: o objetivo da IA não é ser acurada — é **parecer** acurada.
@@ -740,113 +719,54 @@ E o passo que quase ninguém dá:
 A referência existir não basta. Ela precisa **dizer o que você afirma que ela diz**.
 :::
 
-## Limite 3 — os detectores não resolvem {.smaller}
-
-Weber-Wulff et al. (2023) testaram **14 ferramentas** de detecção — 12 gratuitas, mais Turnitin e PlagiarismCheck:
+## Limite 2 — os detectores não resolvem, e erram contra nós {.smaller}
 
 ::: {.columns}
 ::: {.column width="50%"}
-- **Nenhuma** passou de 80% de acurácia; só cinco passaram de 70%.
-- Em texto de IA **editado por humano**, a acurácia caiu para ~42%.
-- Em texto **parafraseado por máquina**, para 26%.
-- **Falsos positivos de 0% a 50%**, conforme a ferramenta.
+**Não funcionam.** Weber-Wulff et al. (2023) testaram 14 ferramentas:
+
+- **nenhuma** passou de 80% de acurácia;
+- em texto de IA **editado por humano**, ~42%; **parafraseado por máquina**, 26%;
+- **falsos positivos de 0% a 50%**, conforme a ferramenta.
 :::
 ::: {.column width="50%"}
-> "as ferramentas de detecção disponíveis **não são nem acuradas nem confiáveis** e têm um viés principal de classificar a saída como escrita por humano, em vez de detectar texto gerado por IA"
+**E o erro tem direção.** Liang et al. (2023):
 
-::: {.credito}
-Original: "the available detection tools are neither accurate nor reliable and have a main bias towards classifying the output as human-written rather than detecting AI-generated text"
+> Os detectores "**classificam erroneamente, de forma consistente, amostras de escrita de não-nativos de inglês como geradas por IA**, ao passo que amostras de nativos são identificadas corretamente."
 :::
 :::
-:::
+
+A própria OpenAI aposentou o detector que lançou, em 20 de julho de 2023, pela "baixa taxa de acurácia".
 
 ::: {.bsl-destaque}
-Os autores recomendam, textualmente, que essas ferramentas **não sejam usadas em contexto acadêmico**.
+A ferramenta falha contra **o pesquisador brasileiro honesto** e passa batido em quem quer burlar. Por isso a governança não pode depender de detecção — depende de **declaração**, que é o próximo bloco.
+:::
+
+::: {.credito}
+Originais: "these detectors consistently misclassify non-native English writing samples as AI-generated, whereas native writing samples are accurately identified" (Liang et al.); "the AI classifier is no longer available due to its low rate of accuracy" (OpenAI).
 :::
 
 ::: {.fonte}
-Weber-Wulff D, Anohina-Naumeca A, Bjelobaba S, Foltýnek T, Guerrero-Dib J, Popoola O, Šigut P, Waddington L (2023). *Testing of detection tools for AI-generated text*. International Journal for Educational Integrity 19:26. doi:10.1007/s40979-023-00146-z
+Weber-Wulff D et al. (2023). Int J Educ Integr 19:26. doi:10.1007/s40979-023-00146-z · Liang W et al. (2023). Patterns 4(7):100779. doi:10.1016/j.patter.2023.100779 · OpenAI, *New AI classifier for indicating AI-written text* (nota de descontinuação)
 :::
 
-## E o erro não é aleatório {.smaller}
+## Limite 3 — leia os termos antes de colar {.smaller}
 
-Liang et al. (2023) mostraram para onde o erro aponta:
-
-> "Nossos resultados revelam que esses detectores **classificam erroneamente, de forma consistente, amostras de escrita de não-nativos de inglês como geradas por IA**, ao passo que amostras de nativos são identificadas corretamente."
-
-::: {.credito}
-Original: "Our findings reveal that these detectors consistently misclassify non-native English writing samples as AI-generated, whereas native writing samples are accurately identified."
-:::
-
-E, no mesmo estudo, estratégias simples de prompt **atenuam esse viés e driblam os detectores**.
-
-::: {.bsl-destaque}
-Leia isso duas vezes, pensando na sua plateia: a ferramenta falha contra **o pesquisador brasileiro honesto** e passa batido em quem quer burlar. Adotar detecção como política institucional é importar esse viés para dentro de casa.
-:::
-
-O melhor argumento, porém, é o mais curto. A própria OpenAI aposentou o detector que ela mesma lançou, e a nota continua na página original:
-
-> "Desde 20 de julho de 2023, o classificador de IA **não está mais disponível, devido à sua baixa taxa de acurácia**." <br><span style="font-size:.72em;opacity:.7">Original: "As of July 20, 2023, the AI classifier is no longer available due to its low rate of accuracy."</span>
-
-::: {.bsl-destaque}
-Por isso a governança do uso de IA **não pode** depender de detecção — depende de **declaração**. É o tema do último bloco.
-:::
-
-::: {.fonte}
-Liang W, Yuksekgonul M, Mao Y, Wu E, Zou J (2023). *GPT detectors are biased against non-native English writers*. Patterns 4(7):100779. doi:10.1016/j.patter.2023.100779 · OpenAI, *New AI classifier for indicating AI-written text* (nota de descontinuação). A assinatura medida por Kobak et al. (2025) é **populacional**: descreve a literatura, não julga um manuscrito.
-:::
-
-## Limite 4 — confidencialidade e propriedade intelectual {.smaller}
-
-Antes de colar qualquer coisa numa ferramenta, verifique nos termos de uso:
+Trabalho alheio já sabemos que não entra. A dúvida real é sobre o **seu** material. Três perguntas para os termos de uso:
 
 - a ferramenta **reivindica direitos** sobre o que você insere ou sobre a saída?
 - dá para **optar por não** ter seu conteúdo usado em treinamento?
 - há opção clara de **exclusão** dos dados?
 
-**Nunca insira:** manuscrito de terceiro sob revisão; projeto alheio (vedação expressa do CNPq); dados sensíveis, sob sigilo ou embargo; achados inéditos ou metodologia própria ainda não publicada.
+::: {.bsl-destaque}
+**E nunca insira:** dados sensíveis, sob sigilo ou embargo; achados inéditos ou metodologia própria ainda não publicada.
+:::
 
 ::: {.fonte}
 Wiley (2026); OUP, *Author use of Artificial Intelligence (AI)*; Elsevier, *Generative AI policies for journals*
 :::
 
-## Limite 5 — o que você não percebe que perdeu {.smaller .opcional}
-
-Sinais de dependência, segundo a própria orientação da Wiley — evite:
-
-- usar IA para **tomar** decisões em vez de informar seu julgamento;
-- apoiar-se **só** em resumos gerados, em vez de ler as fontes primárias;
-- incorporar sugestões **sem entender a razão** delas;
-- usar IA para **pular etapas de formação**.
-
-::: {.bsl-destaque}
-Três perguntas antes de aceitar qualquer trecho: *Eu entendi por quê? Eu conseguiria defender isso numa arguição? Eu assino embaixo?*
-:::
-
-## Checklist operacional {.smaller}
-
-::: {.columns}
-::: {.column width="50%"}
-**Sempre**
-
-- verificar cada DOI num registro real
-- ler a fonte primária que sustenta a afirmação central
-- reescrever com a sua voz
-- registrar ferramenta, versão e mês de uso
-- checar a política do periódico-alvo
-:::
-::: {.column width="50%"}
-**Nunca**
-
-- subir manuscrito ou projeto de terceiro
-- gerar figura que representa dado primário
-- aceitar número, estatística ou citação sem conferir
-- deixar a declaração para a hora da submissão
-- assumir que a política do periódico é igual à da editora
-:::
-:::
-
-# 6 · Como reportar: AIdIT {.bsl-secao background-color="#f3eee3"}
+# 5 · Como reportar: AIdIT {.bsl-secao background-color="#f3eee3"}
 
 ## A pergunta certa não é *se*, é *como* e *onde* {.smaller}
 
@@ -854,7 +774,7 @@ AIdIT = **AI disclosure for Improved Transparency** (Drobniak et al. 2026).
 
 - Framework **padronizado e não punitivo**, desenhado para ecologia e evolução mas aplicável de forma ampla.
 - Estruturado como o **CRediT**: taxonomia de papéis, agora de usos de IA ao longo do ciclo de pesquisa.
-- Objetivo declarado: tornar o trabalho assistido por IA "interpretable, auditable, and comparable, much like author contribution statements or data availability declarations".
+- Pede também a **supervisão humana**: não só o papel da IA, mas **como a saída foi checada, validada ou aprovada** — o elemento praticamente ausente das diretrizes que os autores mineraram.
 
 ::: {.bsl-destaque}
 "Rather than asking **whether** AI was used, the framework asks **how** it was used (e.g. generation, refinement, comparison) and **where** it influenced the research process."
@@ -878,17 +798,6 @@ AIdIT = **AI disclosure for Improved Transparency** (Drobniak et al. 2026).
 Tabela 1 de Drobniak et al. (2026), doi:10.1186/s41073-026-00230-1
 :::
 
-## O elemento que falta em quase toda política {.smaller}
-
-::: {.bsl-destaque}
-**Supervisão humana.** O AIdIT pede que você descreva não só *o papel* da IA, mas **como a saída foi checada, validada ou aprovada**.
-:::
-
-O text mining dos autores mostrou por que isso importa: bigramas ligados a supervisão humana eram **praticamente ausentes** nas diretrizes existentes — exceto "human oversight", com prevalência baixa.
-
-- Desloca o foco de **proibir a ferramenta** para **garantir o controle de qualidade**.
-- Alinha a declaração de IA às normas científicas que já praticamos: dados disponíveis, contribuição de autoria, conflito de interesses.
-
 ## Como implementar na prática {.smaller}
 
 ::: {.columns}
@@ -898,7 +807,7 @@ O text mining dos autores mostrou por que isso importa: bigramas ligados a super
 - Os autores tratam a versão atual como **AIdIT 1.0**, aberta a consenso comunitário.
 
 ::: {.bsl-destaque}
-Para orientadores: exigir uma declaração AIdIT na dissertação transforma "não use IA" (inexequível) em "use e documente" (verificável).
+Para orientadores: exigir uma declaração AIdIT na tese transforma "não use IA" (inexequível) em "use e documente" (verificável). E protege o aluno numa arguição.
 :::
 
 ::: {.credito}
@@ -912,24 +821,6 @@ Fig. 7 de Drobniak et al. (2026), Res Integr Peer Rev, doi:10.1186/s41073-026-00
 :::
 :::
 
-## Outras propostas na mesa {.smaller .opcional}
-
-- **Mehta et al. (2026)** — checklist com três domínios (*conceptual*, *linguistic*, *research assistance*) e declaração padronizada com número de referência citável.
-- **Park (2025)** — exige definir a perspectiva de pesquisa e os pontos-chave **antes** de gerar texto, e **só admite citações fornecidas pelo autor**.
-- **DAISY** (Ahmetoglu et al., 2026) — formulário estruturado, testado com 31 autores:
-
-::: {.bsl-fig .bsl-fig-peq}
-![](assets/figs/daisy-fig1.png){fig-alt="Figura 1 do estudo do DAISY: Fase A, desenho da ferramenta a partir de políticas de editoras, 100 publicações recentes e co-design com 11 participantes; Fase B, estudo com 31 autores; achados-chave: declarações feitas com DAISY foram em média 127 caracteres mais longas e atenderam a mais critérios de completude, e o uso do DAISY não reduziu o conforto dos autores."}
-:::
-
-::: {.bsl-destaque}
-Convergência das três: **estruturar** a declaração aumenta a qualidade do que é declarado. Campo livre e opcional não funciona.
-:::
-
-::: {.credito}
-Fig. 1 de Ahmetoglu, Constantinides & Cox (2026), CHIWORK '26, doi:10.1145/3808045.3808056, sob CC BY 4.0.
-:::
-
 ## Um modelo pronto para copiar {.smaller}
 
 **Generative AI use disclosure**
@@ -940,25 +831,9 @@ Fig. 1 de Ahmetoglu, Constantinides & Cox (2026), CHIWORK '26, doi:10.1145/38080
 Três acréscimos ao modelo da Elsevier: **versão e data**, **quem verificou o quê** (no espírito do MeRIT) e a **negativa explícita de confidencialidade** — que é o que a portaria do CNPq exige e as editoras assumem.
 :::
 
-## E na tese? Não existe regra — existe boa prática {.smaller .opcional}
-
-**Sejamos claros: não há norma que obrigue declarar uso de IA em tese ou dissertação.** Nem a portaria do CNPq, que fala de pesquisa e publicação, nem os programas, nem a CAPES. O que segue é sugestão minha, não exigência.
-
-Mas os autores do AIdIT desenharam o framework justamente para isso:
-
-> "a estrutura do framework o torna particularmente adequado a contextos de ensino superior, incluindo **teses de bacharelado e mestrado, dissertações de doutorado, trabalhos de disciplina** e aprendizagem baseada em projetos."
-
-::: {.bsl-destaque}
-Para orientadores: exigir a declaração converte "não use IA" — que é inexequível e todo mundo sabe — em **"use e documente"**, que é verificável e ensinável. E protege o aluno numa arguição.
-:::
-
-::: {.credito}
-Original: "the framework's structure makes it particularly suitable for higher education contexts, including bachelor's and master's theses, doctoral dissertations, coursework, and project-based learning." — Drobniak et al. (2026), doi:10.1186/s41073-026-00230-1
-:::
-
 ## Modelo para tese e dissertação {.smaller}
 
-Sugestão de seção, logo após os agradecimentos ou no final do capítulo de métodos geral:
+**Nenhuma norma obriga: é sugestão minha.** Seção própria, após os agradecimentos ou no final dos métodos gerais:
 
 > **Declaração de uso de inteligência artificial generativa**
 >
@@ -978,36 +853,24 @@ Repare no que faz esse modelo funcionar: ele declara **onde não houve uso** tan
 
 ## O contra-argumento que você vai ouvir {.smaller}
 
-Wang & Gong (2025) analisaram as políticas de IA para revisão por pares de **802 periódicos** e chegaram a uma conclusão incômoda para tudo que acabei de defender:
+Wang & Gong (2025), depois de analisar as políticas de **802 periódicos**:
 
-> "Como vários estudos discutiram, **não há método confiável** para identificar com eficácia textos gerados por IA. **Nem revisores, nem editores, nem ferramentas de IA** conseguem distinguir com acurácia texto gerado por IA de texto gerado por humano. Muitos periódicos pedem que autores ou revisores declarem seu uso de IA mas, lamentavelmente, **essas declarações não têm peso**."
-
-::: {.credito}
-Original: "As several studies have discussed, there is no reliable method to effectively identify AI-generated texts. Neither reviewers, editors, nor AI tools can accurately distinguish between AI-generated text and human-generated text. Many journals ask authors or reviewers to declare their AI use, but regrettably, these declarations carry no weight."
-:::
-
-E os números de prevalência não fecham entre si: ~38% dos artigos do *JBJS* podem conter conteúdo gerado por IA; ~19% dos acadêmicos numa pesquisa da Wiley admitem ter usado LLM na revisão; no *Journal of Food Science*, mais de 95% dos revisores declararam não ter usado.
-
-> "A series of conflicting survey and research findings indicate that both the use of AI technology and the extent of its adoption remain difficult to assess."
-
-::: {.fonte}
-Wang Z, Gong M (2025). Learned Publishing 39(1). doi:10.1002/leap.2035 (CC BY-NC 4.0). Os números internos são de Callanan et al. (2025), Wiley (2025) e Hartel (2025), conforme citados nesse artigo.
-:::
-
-## A resposta: declarar não é detectar {.smaller}
+> "Muitos periódicos pedem que autores ou revisores declarem seu uso de IA mas, lamentavelmente, **essas declarações não têm peso**."
 
 ::: {.bsl-destaque}
 A objeção é boa — e mira no alvo errado. **Declaração nunca foi mecanismo de detecção.** É registro de responsabilidade.
 :::
 
-- Ela **não impede** quem quer fraudar. Nada na revisão por pares impede.
-- Ela **protege quem age de boa-fé**, e dá ao leitor o que precisa para julgar a proveniência do que lê.
-- É exatamente o que fazemos com **conflito de interesses** há décadas: essa declaração também não é verificável, e ninguém propõe abandoná-la por isso.
+- Ela **não impede** quem quer fraudar; **protege quem age de boa-fé** e dá ao leitor como julgar a proveniência do que lê.
+- É o que fazemos há décadas com **conflito de interesses**: também não é verificável, e ninguém propõe abandoná-lo por isso.
+- A alternativa, apertar a triagem, **prejudica pesquisa legítima** — com risco desproporcional para quem está em início de carreira (Byrne et al. 2025).
 
-E há um custo do outro lado, que Byrne et al. (2025) detalham: apertar a triagem para compensar a falta de detecção **prejudica pesquisa legítima**, com risco desproporcional para pesquisadores em início de carreira — e as ferramentas de triagem são pagas e de critérios não divulgados, o que penaliza justamente os periódicos menores e do Sul global.
+::: {.credito}
+Original: "Many journals ask authors or reviewers to declare their AI use, but regrettably, these declarations carry no weight."
+:::
 
 ::: {.fonte}
-Byrne JA, Abalkina A, Christopher J, Soulière MF (2025). *Rethinking Peer Review Using the Swiss Cheese Model to Better Flag Problematic Manuscripts*. Learned Publishing 38(4). doi:10.1002/leap.2021
+Wang Z, Gong M (2025). Learned Publishing 39(1). doi:10.1002/leap.2035 (CC BY-NC 4.0) · Byrne JA, Abalkina A, Christopher J, Soulière MF (2025). Learned Publishing 38(4). doi:10.1002/leap.2021
 :::
 
 ## Síntese: cinco regras {.smaller}
@@ -1042,6 +905,35 @@ Slides, código-fonte e todas as referências deste seminário estão no reposit
 ![](assets/qr-provetelab.png){fig-alt="QR code para provetelab.org"}
 :::
 :::
+:::
+
+## Apoio — e se descumprir a portaria? {.smaller}
+
+A portaria não cria uma infração específica de "uso indevido de IA". Ela funciona pelo resultado:
+
+- **Infrações gravíssimas** (Art. 33): fabricação, falsificação ou manipulação fraudulenta de dados; **plágio**; submissão ou publicação duplicada; burla de processos avaliativos.
+- **Sanções** (Art. 34), isoladas ou cumuladas: advertência formal; suspensão de bolsas e auxílios; impedimento de participar de ações de fomento; **suspensão do Currículo Lattes de 3 meses a 1 ano**; devolução de recursos; revogação da outorga.
+
+::: {.bsl-destaque}
+Referência fabricada por LLM que passa para o texto final não é "erro da ferramenta". Pela alínea (d), é responsabilidade integral dos autores.
+:::
+
+## Apoio — outras propostas de declaração {.smaller}
+
+- **Mehta et al. (2026)** — checklist com três domínios (*conceptual*, *linguistic*, *research assistance*) e declaração padronizada com número de referência citável.
+- **Park (2025)** — exige definir a perspectiva de pesquisa e os pontos-chave **antes** de gerar texto, e **só admite citações fornecidas pelo autor**.
+- **DAISY** (Ahmetoglu et al., 2026) — formulário estruturado, testado com 31 autores:
+
+::: {.bsl-fig .bsl-fig-peq}
+![](assets/figs/daisy-fig1.png){fig-alt="Figura 1 do estudo do DAISY: Fase A, desenho da ferramenta a partir de políticas de editoras, 100 publicações recentes e co-design com 11 participantes; Fase B, estudo com 31 autores; achados-chave: declarações feitas com DAISY foram em média 127 caracteres mais longas e atenderam a mais critérios de completude, e o uso do DAISY não reduziu o conforto dos autores."}
+:::
+
+::: {.bsl-destaque}
+Convergência das três: **estruturar** a declaração aumenta a qualidade do que é declarado. Campo livre e opcional não funciona.
+:::
+
+::: {.credito}
+Fig. 1 de Ahmetoglu, Constantinides & Cox (2026), CHIWORK '26, doi:10.1145/3808045.3808056, sob CC BY 4.0.
 :::
 
 ## Referências {.smaller}
@@ -1112,7 +1004,7 @@ Estes slides: © Diogo B. Provete, sob [CC BY 4.0](https://creativecommons.org/l
 ## Declaração de uso de IA nesta apresentação {.smaller}
 
 ::: {.bsl-destaque}
-Estes slides foram preparados com apoio de **Claude (Anthropic), setembro de 2026**, nas etapas de **redação** (estruturação do roteiro e redação de texto a partir de prompts) e **curadoria de dados** (extração das políticas editoriais a partir das páginas oficiais e dos PDFs fornecidos pelo autor).
+Estes slides foram preparados com apoio de **Claude (Anthropic), setembro a dezembro de 2026**, nas etapas de **redação** (estruturação do roteiro e redação e enxugamento de texto a partir de prompts) e **curadoria de dados** (extração das políticas editoriais a partir das páginas oficiais e dos PDFs fornecidos pelo autor).
 :::
 
 Todas as citações literais foram conferidas contra os documentos-fonte; todos os DOIs e URLs foram verificados em registros reais. O autor revisou e editou o conteúdo e assume integral responsabilidade por ele. Nenhum manuscrito, projeto ou dado não publicado de terceiros foi inserido em ferramentas de IA generativa.
