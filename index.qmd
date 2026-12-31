@@ -3,8 +3,6 @@ title: "IA na redação científica"
 subtitle: "Ética, regras editoriais e boas práticas de reporte"
 author: "Diogo B. Provete"
 institute: "Instituto de Biociências, UFMS · Biodiversity Synthesis Lab"
-date: today
-date-format: "D [de] MMMM [de] YYYY"
 lang: pt-BR
 format:
   revealjs:
@@ -941,22 +939,32 @@ Fig. 1 de Ahmetoglu, Constantinides & Cox (2026), CHIWORK '26, doi:10.1145/38080
 **Artigos**
 
 - Ahmetoglu Y, Constantinides M, Cox A (2026). *AI Disclosure with DAISY*. CHIWORK '26. doi:10.1145/3808045.3808056
+- Bao T, Zhao Y, Mao J, Zhang C (2025). *Examining linguistic shifts in academic writing before and after the launch of ChatGPT: a study on preprint papers*. Scientometrics 130:3597–3627. doi:10.1007/s11192-025-05341-y
 - Byrne JA, Abalkina A, Christopher J, Soulière MF (2025). *Rethinking Peer Review Using the Swiss Cheese Model to Better Flag Problematic Manuscripts*. Learned Publishing 38(4). doi:10.1002/leap.2021
 - Davison RM et al. (2026). *Research Integrity Matters, But It Is Undermined by Generative AI*. Information Systems Journal. doi:10.1111/isj.70055
 - Drobniak SM et al. (2026). *A systematic map of generative AI guidelines and reporting in ecology and evolutionary biology: towards the framework of AI disclosure for Improved Transparency (AIdIT)*. Research Integrity and Peer Review. doi:10.1186/s41073-026-00230-1
 - Hilliard A, Gulley A, Kazim E, Koshiyama AS (2026). *Artificial intelligence policy worldwide: a comparative analysis*. R. Soc. Open Sci. 13:242234. doi:10.1098/rsos.242234
-- Kobak D, González-Márquez R, Horvát E-Á, Lause J (2025). *Delving into LLM-assisted writing in biomedical publications through excess vocabulary*. Science Advances. doi:10.1126/sciadv.adt3813
-- Larivière V, Haustein S, Mongeon P (2015). *The Oligopoly of Academic Publishers in the Digital Era*. PLoS ONE 10(6):e0127502. doi:10.1371/journal.pone.0127502
+- Ioannidis JPA, Klavans R, Boyack KW (2018). *Thousands of scientists publish a paper every five days*. Nature 561:167–169. doi:10.1038/d41586-018-06185-8
 
 ## Referências {.smaller}
 
 **Artigos** (continuação)
 
 - Jamali HR, Wakeling S, Luca EJ (2025). *Challenges and Strategies in Local Journal Publishing: Perspectives of Australian Journal Editors*. Learned Publishing 39(1). doi:10.1002/leap.2034
+- Kobak D, González-Márquez R, Horvát E-Á, Lause J (2025). *Delving into LLM-assisted writing in biomedical publications through excess vocabulary*. Science Advances. doi:10.1126/sciadv.adt3813
+- Kousha K, Thelwall M (2026). *How much are LLMs changing the language of academic papers after ChatGPT? A multi-database and full text analysis*. Scientometrics. doi:10.1007/s11192-026-05601-5
+- Larivière V, Haustein S, Mongeon P (2015). *The Oligopoly of Academic Publishers in the Digital Era*. PLoS ONE 10(6):e0127502. doi:10.1371/journal.pone.0127502
 - Martin SJ (2026). *The FEBS Journal in 2026: Safeguarding scientific integrity amid the rise of the machines*. FEBS Journal 293:5–9. doi:10.1111/febs.70388
 - McClure CJW (2026). *Generative-AI policies vary widely across top ornithology journals*. Ibis 168:1159–1163. doi:10.1111/ibi.70054
 - Mehta N et al. (2026). *A call for clarity: a unified checklist for reporting use of large language models in writing scientific manuscripts*. Research Integrity and Peer Review 11:24. doi:10.1186/s41073-026-00212-3
+
+## Referências {.smaller}
+
+**Artigos** (continuação)
+
 - Park J (2025). *Towards a transparent and reproducible AI-assisted research paper writing*. Genomics & Informatics 23:26. doi:10.1186/s44342-025-00057-0
+- Siler K (2026). *The diffusion of large language models in published academic articles*. PNAS 123(22):e2605754123. doi:10.1073/pnas.2605754123
+- Turchini GM (2026). *Can AI Write Your Next Review? Yes. Does That Make Real Review Articles Redundant? No*. Reviews in Aquaculture 18:e70196. doi:10.1111/raq.70196
 - Wang Z, Gong M (2025). *A Cross-Disciplinary Analysis of AI Policies in Academic Peer Review*. Learned Publishing 39(1). doi:10.1002/leap.2035
 - White RR (2025). *Generative artificial intelligence tools in journal article preparation*. JDS Communications 6:452–457. doi:10.3168/jdsc.2024-0707
 - *Best Practices for Using AI When Writing Scientific Manuscripts* (2023). ACS Nano 17:4091–4093. doi:10.1021/acsnano.3c01544

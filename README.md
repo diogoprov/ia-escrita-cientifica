@@ -21,7 +21,7 @@ Todas as citações literais de políticas e normas foram extraídas das página
 
 ## Roteiro de tempo
 
-São 61 slides, dos quais 6 são aberturas de bloco (5 s cada), 6 são referências e declaração de IA e 2 são de apoio para as perguntas, depois do *Obrigado*. Sobram **~47 slides** apresentáveis.
+São 62 slides, dos quais 6 são aberturas de bloco (5 s cada), 7 são referências e declaração de IA e 2 são de apoio para as perguntas, depois do *Obrigado*. Sobram **~47 slides** apresentáveis.
 
 **Lição da primeira apresentação (out/2026):** as perguntas vieram no meio, não no fim, e custaram de 8 a 15 min. Num grupo engajado isso não sai de corte nenhum — o deck precisa caber em **~28 min de fala**, não em 38. Ou se anuncia no começo que as perguntas ficam para o fim de cada bloco.
 
